@@ -1,0 +1,9 @@
+# Custom Pattern File Example
+# Format: TYPE:REGEX_PATTERN
+# Lines starting with # are comments
+
+# Custom flag formats
+CUSTOM_FLAG:ICC\{[A-Za-z0-9]+\}
+
+
+
